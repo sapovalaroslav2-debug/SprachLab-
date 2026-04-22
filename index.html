@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SprachLab</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav id="sidebar" class="sidebar">
+<h2>SprachLab</h2>
+<a onclick="showSection('home')">Home</a>
+<a onclick="showSection('linguistik')">Linguistik</a>
+<a onclick="showSection('sprachen')">Sprachen</a>
+<a onclick="showSection('denken')">Denken</a>
+<a onclick="showSection('gesellschaft')">Gesellschaft</a>
+<a onclick="showSection('technologie')">Technologie</a>
+</nav>
+
+<header class="hero">
+<img src="logo.png" class="logo">
+<h1>SprachLab</h1>
+</header>
+
+<main>
+
+<section id="home" class="content active">
+<h2>SprachLab – Institut für Sprachen und Denken</h2>
+<p>Modernes Sprachinstitut für Sprache, Denken und Technologie.</p>
+</section>
+
+<section id="linguistik" class="content"><h2>Linguistik</h2></section>
+<section id="sprachen" class="content"><h2>Sprachenlernen</h2></section>
+<section id="denken" class="content"><h2>Denken</h2></section>
+<section id="gesellschaft" class="content"><h2>Gesellschaft</h2></section>
+<section id="technologie" class="content"><h2>Technologie</h2></section>
+
+</main>
+
+<footer>
+<p>sprachlab993@gmail.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
